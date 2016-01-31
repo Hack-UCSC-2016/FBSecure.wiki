@@ -1,5 +1,5 @@
 ## Inspiration
-We were inspired by the film, Citizenfour, a documentary following Edward Snowden and his involvement in the NSA spying scandal.  It made us realize the impact that encryption has on peoples lives by protecting the whistleblowers that improve our world's social justice and equality.
+We were inspired by the film, Citizenfour, a documentary following Edward Snowden and his involvement in the NSA spying scandal.  It made us realize the impact that encryption has on peoples lives by protecting the whistleblowers who improve our world's social justice and equality.
 
 ## What it does
 FBSecure will encrypt messages on Facebook Messenger between users of FBSecure, but still allow unencrypted messaging between people without FBSecure.
